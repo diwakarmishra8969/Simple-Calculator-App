@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: rgb(54, 53, 53);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px;
+}
+.box {
+    height: 400px;
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-direction: column;
+    background: linear-gradient(rgba(34, 38, 253, 0.956), rgba(58, 245, 220, 0.617));
+    border-radius: 5px;
+}
+h2 {
+     font-family: "Fira Sans", sans-serif;
+     font-weight: 200;
+     font-size: x-large;
+     color: rgb(25, 27, 27);
+}
+input {
+    padding: 15px 25px;
+    border-radius: 10px;
+    border: none;
+}
+ button {
+     padding: 10px 20px;
+     border-radius: 10px;
+     border: none;
+     font-family: "Fira Sans", sans-serif;
+     font-weight: 200;
+     font-size: x-large;
+     background: linear-gradient(rgba(22, 2, 56, 0.704), rgba(255, 0, 200, 0.46)
+     );
+     cursor: pointer;
+}
+#btn-0 {
+    padding: 10px 50px;
+}
